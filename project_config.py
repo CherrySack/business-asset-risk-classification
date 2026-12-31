@@ -22,3 +22,9 @@ PROJECTS = {
                  field("criticality", "Operational criticality (1–5)", "scale", default=3),
                  field("replacement", "Replacement cost", "number", default=10000), DATE], "asset"),
 }
+
+# Additional workflow fields
+PROJECTS[67]["fields"].extend([
+    field('location', 'Business location', 'text', (), ''),
+    field('dependency', 'Operational dependencies', 'long', (), ''),
+])
